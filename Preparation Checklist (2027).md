@@ -13,12 +13,12 @@
 - [ ] Check all manuals and documents in Google Drive
 Important: Applications must be submitted at least two weeks before the examination date.
 
-プロ検 – 準備チェックリスト（2027年）
-申込マニュアル（申込手順・スケジュール・締切日）
-試験当日の運営マニュアル
-本部宛ての連絡文書
-受験確認書・受験料のお支払い案内
-試験用パソコンの準備マニュアル
+プロ検 – 準備チェックリスト（2027年）  
+申込マニュアル（申込手順・スケジュール・締切日）  
+試験当日の運営マニュアル  
+本部宛ての連絡文書  
+受験確認書・受験料のお支払い案内  
+試験用パソコンの準備マニュアル  
 受験者一覧（Excel）
 在校生向け案内チラシ
 申込用メールアドレスの変更
